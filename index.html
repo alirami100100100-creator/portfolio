@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ali Rami, ingénieur en Génie Digital et Intelligence Artificielle : vision par ordinateur, machine learning, data mining et développement web.">
+    <title>Ali Rami | Ingénieur Génie Digital &amp; IA</title>
+    <!-- box icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/book3d.css">
+</head>
+<body>
+<!--
+    =====================================================================
+    À COMPLÉTER (signalé par ✏️ dans le code)
+    - images/profile.jpg  -> votre photo
+    - Liens LinkedIn / GitHub
+    - Formulaire de contact : remplacez VOTRE_ID (formspree.io)
+    Le CV (cv.pdf) est déjà inclus et se télécharge depuis le site.
+    =====================================================================
+-->
+
+    <!-- header design -->
+    <header class="header">
+        <a href="#home" class="logo">Ali<span>.</span></a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Accueil</a>
+            <a href="#about">À propos</a>
+            <a href="#education">Parcours</a>
+            <a href="#stage">Stage</a>
+            <a href="#skills">Compétences</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- home section design -->
+    <section class="home show-animate" id="home">
+        <div class="home-content">
+            <p class="hello reveal">Bonjour, je suis</p>
+            <h1 class="reveal">Ali Rami</h1>
+            <div class="text-animate reveal">
+                <h3>Ingénieur Génie Digital &amp; IA</h3>
+            </div>
+            <p class="reveal">
+                Spécialisé en vision par ordinateur, machine learning et développement web, je conçois des
+                solutions intelligentes qui automatisent et fiabilisent les processus, de la logistique
+                portuaire à l'industrie, dans tous les secteurs.
+            </p>
+
+            <div class="buttons reveal">
+                <a href="#contact" class="button">Me contacter</a>
+                <a href="docs/cv.pdf" class="button outline" download="CV Ali Rami.pdf"><i class='bx bx-download'></i> Télécharger CV</a>
+            </div>
+
+            <!-- ✏️ remplacez les # par vos liens LinkedIn et GitHub -->
+            <div class="home-sci reveal">
+                <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="mailto:Alirami100100100@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
+            </div>
+        </div>
+
+        <div class="home-img reveal">
+            <div class="frame">
+                <!-- ✏️ votre photo : images/profile.jpg -->
+                <img src="images/profile.jpeg" alt="Ali Rami" data-placeholder="Photo">
+            </div>
+            <div class="home-badge"><i class='bx bx-brain'></i> IA · Vision · Web</div>
+        </div>
+    </section>
+
+    <!-- about section design -->
+    <section class="about" id="about">
+        <h2 class="heading reveal">À <span>propos</span></h2>
+
+        <div class="about-img reveal">
+            <img src="images/profile.jpeg" alt="Ali Rami" data-placeholder="Photo">
+            <span class="circle-spin"></span>
+        </div>
+
+        <div class="about-content">
+            <h3 class="reveal">Ingénieur Génie Digital &amp; Intelligence Artificielle</h3>
+            <p class="reveal">
+                Ingénieur en Génie Digital et Intelligence Artificielle, j'allie programmation, analyse de
+                données et intelligence artificielle pour résoudre des problèmes concrets. Lors de mon stage
+                chez Marsa Maroc, j'ai conçu une plateforme web de gestion du terminal voiturier qui identifie
+                automatiquement les véhicules entrant et sortant des navires grâce à un modèle YOLO et à l'OCR.
+                Rigoureux, curieux et à l'aise en équipe, j'aime transformer une idée en solution qui fonctionne
+                sur le terrain, quel que soit le secteur.
+            </p>
+
+            <h4 class="interests-title reveal">Ce que j'apporte</h4>
+            <div class="strengths reveal">
+                <div class="strength">
+                    <i class='bx bx-scan'></i>
+                    <h5>Vision par ordinateur</h5>
+                    <p>Détection d'objets avec YOLO, lecture de texte par OCR, reconnaissance faciale.</p>
+                </div>
+                <div class="strength">
+                    <i class='bx bx-window-alt'></i>
+                    <h5>Applications web</h5>
+                    <p>Plateformes de gestion complètes : interface, logique métier et base de données.</p>
+                </div>
+                <div class="strength">
+                    <i class='bx bx-line-chart'></i>
+                    <h5>Analyse de données</h5>
+                    <p>Machine learning, data mining et visualisation pour aider à la décision.</p>
+                </div>
+            </div>
+
+            <h4 class="interests-title reveal">En dehors du travail</h4>
+            <div class="interests reveal">
+                <div class="interest"><i class='bx bx-body'></i><span>Aïkido</span></div>
+                <div class="interest"><i class='bx bx-basketball'></i><span>Basketball</span></div>
+                <div class="interest"><i class='bx bx-football'></i><span>Football</span></div>
+                <div class="interest"><i class='bx bx-run'></i><span>Marathon</span></div>
+            </div>
+
+            <div class="buttons center reveal">
+                <a href="#stage" class="button">Découvrir mon stage</a>
+                <a href="#skills" class="button outline">Mes compétences</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- education section design -->
+    <section class="education" id="education">
+        <h2 class="heading reveal">Mon <span>Parcours</span></h2>
+
+        <div class="timeline-row">
+            <div class="timeline-column reveal">
+                <h3 class="timeline-title"><i class='bx bxs-graduation'></i> Formation &amp; projets</h3>
+
+                <div class="timeline-box">
+                    <div class="timeline-content">
+                        <div class="year"><i class='bx bxs-calendar'></i> 2025 – Présent</div>
+                        <h3>Cycle Ingénieur — Suptech Santé</h3>
+                        <p>Génie Digital et Intelligence Artificielle (2<sup>e</sup> année) : intelligence artificielle, génie logiciel, bases de données, réseaux, traitement du signal et des images.</p>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="year"><i class='bx bxs-calendar'></i> 2023 – 2025</div>
+                        <h3>Classes Préparatoires Scientifiques</h3>
+                        <p>Mathématiques, physique et sciences de l'ingénieur ; bases solides en algorithmique et en programmation C/C++ et Python.</p>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="year"><i class='bx bx-code-block'></i> Projet</div>
+                        <h3>Authentification par reconnaissance faciale</h3>
+                        <p>Système de reconnaissance faciale développé en Python, avec analyse des données (NumPy) et visualisation des résultats (Matplotlib).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-column reveal">
+                <h3 class="timeline-title"><i class='bx bxs-briefcase'></i> Expérience</h3>
+
+                <div class="timeline-box">
+                    <div class="timeline-content">
+                        <div class="year"><i class='bx bxs-briefcase'></i> Stage</div>
+                        <h3>Stagiaire ingénieur — Marsa Maroc</h3>
+                        <p>Conception et développement d'une plateforme web de gestion du terminal voiturier, avec
+                           détection et lecture automatiques des immatriculations (YOLO + OCR) à l'entrée et à la
+                           sortie des navires. <a href="#stage" class="more-link">Voir le détail →</a></p>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="year"><i class='bx bxs-flag-checkered'></i> 3 années consécutives</div>
+                        <h3>Organisateur — Marathon 10 km de l'école</h3>
+                        <p>Organisation et logistique de la course : coordination des équipes, des participants et du parcours ; organisation d'autres événements scolaires et sportifs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- stage section design -->
+    <section class="stage" id="stage">
+        <h2 class="heading reveal">Mon <span>Stage</span></h2>
+        <p class="section-sub reveal">Marsa Maroc — Terminal voiturier intelligent</p>
+
+        <div class="stage-grid">
+            <div class="stage-info">
+                <div class="stage-card reveal">
+                    <h3><i class='bx bx-buildings'></i> Contexte</h3>
+                    <p>Le terminal voiturier gère l'embarquement et le débarquement de véhicules sur les navires.
+                       Chaque véhicule doit être identifié et enregistré à son passage, à l'entrée comme à la sortie.</p>
+                </div>
+                <div class="stage-card reveal">
+                    <h3><i class='bx bx-target-lock'></i> Mission</h3>
+                    <p>Concevoir et développer une plateforme web de gestion du terminal, et automatiser
+                       l'identification des véhicules grâce à la vision par ordinateur.</p>
+                </div>
+                <div class="stage-card reveal">
+                    <h3><i class='bx bx-trending-up'></i> Objectif</h3>
+                    <p>Identifier les véhicules plus rapidement et de façon plus fiable, et centraliser le suivi
+                       des entrées et sorties dans un seul outil.</p>
+                </div>
+            </div>
+
+            <div class="stage-flow reveal">
+                <h3>Fonctionnement de la solution</h3>
+                <div class="flow-step">
+                    <span class="flow-n">01</span>
+                    <div><h4>Détection de la plaque</h4><p>Un modèle YOLO, entraîné pendant le stage, localise la plaque d'immatriculation sur l'image du véhicule.</p></div>
+                </div>
+                <div class="flow-step">
+                    <span class="flow-n">02</span>
+                    <div><h4>Lecture du matricule</h4><p>L'OCR extrait automatiquement le numéro de la plaque détectée.</p></div>
+                </div>
+                <div class="flow-step">
+                    <span class="flow-n">03</span>
+                    <div><h4>Enregistrement automatique</h4><p>L'entrée ou la sortie du véhicule est enregistrée dans la plateforme.</p></div>
+                </div>
+                <div class="flow-step">
+                    <span class="flow-n">04</span>
+                    <div><h4>Gestion du terminal</h4><p>La plateforme web permet de suivre et de gérer les véhicules présents et leurs mouvements.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="stage-skills reveal">
+            <h3>Compétences mobilisées</h3>
+            <div class="pills">
+                <span>Vision par ordinateur</span><span>Entraînement de modèle YOLO</span><span>OCR</span>
+                <span>Python</span><span>Développement web</span><span>Bases de données</span>
+                <span>Analyse du besoin</span><span>Travail en équipe</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- skills section design (carnet de compétences 3D) -->
+    <section class="skills" id="skills">
+        <h2 class="heading reveal">Mes <span>Compétences</span></h2>
+        <p class="section-sub reveal">Feuilletez le carnet : 4 pages pour découvrir mes compétences en détail.</p>
+
+        <div class="book3d" id="book3d">
+            <div class="book-fit">
+                <div class="scene">
+                <div class="tilt">
+                    <div class="book">
+
+                        <div class="board board-left"></div>
+                        <div class="board board-right"></div>
+                        <div class="edges edges-left"></div>
+                        <div class="edges edges-right"></div>
+                        <div class="ribbon"></div>
+
+                        <!-- ========== FEUILLE 0 : couverture / sommaire ========== -->
+                        <div class="sheet" id="sheet-cover">
+
+                            <div class="face front cover-front">
+                                <div class="cover-top"><span>Carnet</span><span>2026</span></div>
+                                <p class="cover-kicker">carnet de compétences</p>
+                                <h1>Ali<br>Rami</h1>
+                                <p class="cover-role">Ingénieur Génie Digital &amp; IA</p>
+                                <div class="halftone"></div>
+                                <div class="sticker cover-sticker">
+                                    <svg viewBox="0 0 100 100">
+                                        <defs><path id="circle-cover" d="M50,50 m-36,0 a36,36 0 1,1 72,0 a36,36 0 1,1 -72,0"/></defs>
+                                        <text><textPath href="#circle-cover">ouvrir ✶ ouvrir ✶ ouvrir ✶ ouvrir ✶ </textPath></text>
+                                    </svg>
+                                    <i class='bx bx-book-open'></i>
+                                </div>
+                                <span class="cover-hint">Cliquez pour ouvrir</span>
+                            </div>
+
+                            <!-- sommaire -->
+                            <div class="face back">
+                                <h1 class="title no-count">Sommaire</h1>
+                                <p class="page-intro">Mes compétences, classées par domaine. Cliquez sur un chapitre pour y aller directement.</p>
+
+                                <ol class="toc" data-stagger>
+                                    <li data-goto="1"><span class="toc-n">01</span><span class="toc-t">Intelligence artificielle &amp; vision</span><span class="toc-p">p. 1</span></li>
+                                    <li data-goto="2"><span class="toc-n">02</span><span class="toc-t">Développement web</span><span class="toc-p">p. 2</span></li>
+                                    <li data-goto="3"><span class="toc-n">03</span><span class="toc-t">Programmation &amp; données</span><span class="toc-p">p. 3</span></li>
+                                    <li data-goto="4"><span class="toc-n">04</span><span class="toc-t">Outils, langues &amp; savoir-être</span><span class="toc-p">p. 4</span></li>
+                                </ol>
+
+                                <span class="nav-btn prev close-book" title="Fermer le carnet"><i class='bx bx-left-arrow-alt'></i></span>
+                            </div>
+                        </div>
+
+                        <!-- ========== FEUILLE 1 : pages 1 & 2 ========== -->
+                        <div class="sheet" id="sheet-1">
+
+                            <!-- page 1 : IA & vision -->
+                            <div class="face front">
+                                <h1 class="title">Intelligence <em>artificielle</em></h1>
+
+                                <div class="sk-list" data-stagger>
+                                    <div class="sk">
+                                        <i class='bx bx-scan'></i>
+                                        <div>
+                                            <h3>Vision par ordinateur — YOLO</h3>
+                                            <p>Entraînement d'un modèle de détection d'objets pour localiser les plaques d'immatriculation.</p>
+                                            <span class="used">Stage Marsa Maroc</span>
+                                        </div>
+                                    </div>
+                                    <div class="sk">
+                                        <i class='bx bx-text'></i>
+                                        <div>
+                                            <h3>OCR</h3>
+                                            <p>Lecture automatique de texte dans les images : extraction des numéros de matricule.</p>
+                                            <span class="used">Stage Marsa Maroc</span>
+                                        </div>
+                                    </div>
+                                    <div class="sk">
+                                        <i class='bx bx-brain'></i>
+                                        <div>
+                                            <h3>Machine Learning</h3>
+                                            <p>Préparation des données, entraînement et évaluation de modèles prédictifs.</p>
+                                            <span class="used">Reconnaissance faciale</span>
+                                        </div>
+                                    </div>
+                                    <div class="sk">
+                                        <i class='bx bx-search-alt'></i>
+                                        <div>
+                                            <h3>Data Mining</h3>
+                                            <p>Exploration de jeux de données pour en extraire des tendances et des informations utiles.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <span class="number-page">1</span>
+                                <span class="nav-btn next" data-sheet="sheet-1"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+
+                            <!-- page 2 : web -->
+                            <div class="face back">
+                                <h1 class="title">Développement <em>web</em></h1>
+
+                                <div class="sk-list" data-stagger>
+                                    <div class="sk">
+                                        <i class='bx bxl-html5'></i>
+                                        <div>
+                                            <h3>HTML &amp; CSS</h3>
+                                            <p>Interfaces claires, structurées et adaptées à tous les écrans (responsive).</p>
+                                        </div>
+                                    </div>
+                                    <div class="sk">
+                                        <i class='bx bxl-javascript'></i>
+                                        <div>
+                                            <h3>JavaScript</h3>
+                                            <p>Pages dynamiques et interactives : formulaires, animations, logique côté client.</p>
+                                        </div>
+                                    </div>
+                                    <div class="sk">
+                                        <i class='bx bxl-php'></i>
+                                        <div>
+                                            <h3>PHP</h3>
+                                            <p>Logique côté serveur et liaison entre l'application et la base de données.</p>
+                                        </div>
+                                    </div>
+                                    <div class="sk highlight">
+                                        <i class='bx bx-car'></i>
+                                        <div>
+                                            <h3>Réalisation : plateforme du terminal voiturier</h3>
+                                            <p>Application web de gestion des véhicules connectée à la détection YOLO + OCR.</p>
+                                            <span class="used">Stage Marsa Maroc</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <span class="number-page">2</span>
+                                <span class="nav-btn prev" data-sheet="sheet-1"><i class='bx bx-left-arrow-alt'></i></span>
+                            </div>
+                        </div>
+
+                        <!-- ========== FEUILLE 2 : pages 3 & 4 ========== -->
+                        <div class="sheet" id="sheet-2">
+
+                            <!-- page 3 : programmation & données -->
+                            <div class="face front">
+                                <h1 class="title">Programmation <em>&amp; données</em></h1>
+
+                                <div class="sk-list" data-stagger>
+                                    <div class="sk">
+                                        <i class='bx bxl-python'></i>
+                                        <div>
+                                            <h3>Python</h3>
+                                            <p>Langage principal pour l'IA et l'analyse : NumPy, Matplotlib, modèles de vision.</p>
+                                        </div>
+                                    </div>
+                                    <div class="sk">
+                                        <i class='bx bx-code-curly'></i>
+                                        <div>
+                                            <h3>C &amp; C++</h3>
+                                            <p>Algorithmique, structures de données et programmation proche de la machine.</p>
+                                        </div>
+                                    </div>
+                                    <div class="sk">
+                                        <i class='bx bx-data'></i>
+                                        <div>
+                                            <h3>Oracle &amp; SQL</h3>
+                                            <p>Conception de bases de données relationnelles, requêtes et gestion des données.</p>
+                                        </div>
+                                    </div>
+                                    <div class="sk">
+                                        <i class='bx bx-git-branch'></i>
+                                        <div>
+                                            <h3>Génie logiciel &amp; réseaux</h3>
+                                            <p>Analyse du besoin, conception d'applications et bases des réseaux informatiques.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <span class="number-page">3</span>
+                                <span class="nav-btn next" data-sheet="sheet-2"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+
+                            <!-- page 4 : outils, langues, savoir-être -->
+                            <div class="face back">
+                                <h1 class="title">Outils <em>&amp; savoir-être</em></h1>
+
+                                <div class="p4" data-stagger>
+                                    <div class="skill-group">
+                                        <h4><i class='bx bx-wrench'></i> Outils d'ingénierie</h4>
+                                        <div class="chips"><span>MATLAB</span><span>Excel</span><span>TIA Portal</span><span>SolidWorks</span><span>COMSOL Multiphysics</span></div>
+                                    </div>
+                                    <div class="skill-group">
+                                        <h4><i class='bx bx-conversation'></i> Langues</h4>
+                                        <div class="langs">
+                                            <div><span>Arabe</span><em>Maternelle</em></div>
+                                            <div><span>Français</span><em>Intermédiaire</em></div>
+                                            <div><span>Anglais</span><em>Intermédiaire</em></div>
+                                        </div>
+                                    </div>
+                                    <div class="skill-group">
+                                        <h4><i class='bx bx-user-check'></i> Savoir-être</h4>
+                                        <div class="chips"><span>Travail en équipe</span><span>Organisation</span><span>Rigueur</span><span>Curiosité</span><span>Persévérance</span></div>
+                                        <p class="proof">Organisateur du Marathon 10 km de l'école pendant 3 ans ; sportif régulier (aïkido, basketball, football, course).</p>
+                                    </div>
+                                </div>
+
+                                <span class="number-page">4</span>
+                                <span class="nav-btn prev" data-sheet="sheet-2"><i class='bx bx-left-arrow-alt'></i></span>
+                                <a href="#" class="back-profile back-toc"><i class='bx bx-list-ul'></i> Sommaire</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="book-hint">Flèches → et ← pour avancer ou revenir en arrière, clic sur le sommaire, clavier ou glisser</p>
+    </section>
+
+    <!-- contact section design -->
+    <section class="contact" id="contact">
+        <h2 class="heading reveal">Contactez-<span>moi</span></h2>
+
+        <div class="contact-cards reveal">
+            <a class="contact-card" href="mailto:Alirami100100100@gmail.com"><i class='bx bx-envelope'></i><span>Alirami100100100@gmail.com</span></a>
+            <a class="contact-card" href="tel:+212679822034"><i class='bx bx-phone'></i><span>+212 679-822034</span></a>
+            <div class="contact-card"><i class='bx bx-map'></i><span>Casablanca, Maroc</span></div>
+            <a class="contact-card" href="docs/cv.pdf" download="CV Ali Rami.pdf"><i class='bx bx-download'></i><span>Télécharger mon CV</span></a>
+        </div>
+
+        <!-- ✏️ pour recevoir les messages : créez un formulaire gratuit sur
+             https://formspree.io et remplacez VOTRE_ID -->
+        <form id="contact-form" class="reveal" action="https://formspree.io/f/VOTRE_ID" method="POST">
+            <div class="input-row">
+                <div class="input-field"><input type="text" name="nom" placeholder="Nom complet" required></div>
+                <div class="input-field"><input type="email" name="email" placeholder="Adresse email" required></div>
+            </div>
+            <div class="input-row">
+                <div class="input-field"><input type="tel" name="telephone" placeholder="Téléphone"></div>
+                <div class="input-field"><input type="text" name="sujet" placeholder="Sujet" required></div>
+            </div>
+            <div class="input-field textarea-field">
+                <textarea name="message" rows="8" placeholder="Votre message" required></textarea>
+            </div>
+            <button type="submit" class="button">Envoyer le message <i class='bx bx-send'></i></button>
+        </form>
+    </section>
+
+    <!-- footer design -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 Ali Rami | Tous droits réservés.</p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home" aria-label="Haut de page"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/book3d.js"></script>
+</body>
+</html>
